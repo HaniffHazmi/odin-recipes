@@ -1,0 +1,35 @@
+.title,
+.description {
+  text-align: center;
+}
+
+.card {
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.recipes,
+.steps {
+  max-width: 300px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+}
+
+.food-picture {
+  margin: 16px auto;
+}
+
+.big-title {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
